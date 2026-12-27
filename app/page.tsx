@@ -1,19 +1,28 @@
-import AboutMe from '@/components/about-me'
-import ContactForm from '@/components/contact'
-import Presentation from '@/components/presentation'
-import Projects from '@/components/projects'
+import About from '@/components/about'
+import Companies from '@/components/companies'
+import Contact from '@/components/contact'
+import Footer from '@/components/footer'
+import Header from '@/components/header'
+import Hero from '@/components/hero'
+import { Hatch } from '@/components/section'
+import Services from '@/components/services'
 import Technologies from '@/components/technologies'
 
-export default function page() {
+export default function Page() {
   return (
-    <div className='w-full flex items-center justify-center pb-20 bg-gradient-to-b from-white  to-blue-400 to-60% '>
-      <div className='xl:w-1/2 md:w-4/6 lg:w-3/5 flex items-center flex-col gap-20 justify-center px-10'>
-        <Presentation />
-        <AboutMe />
-        <Projects />
+    <div className="frame" id="inicio">
+      <Header />
+      <main>
+        <Hero />
         <Technologies />
-        <ContactForm />
-      </div>
+        <About />
+        <Hatch />
+        <Services />
+        <Companies />
+        <Hatch />
+        <Contact />
+      </main>
+      <Footer />
     </div>
   )
 }

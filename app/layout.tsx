@@ -1,22 +1,19 @@
 import type { Metadata } from 'next'
+import { Geist } from 'next/font/google'
 import './globals.css'
-import { cn } from '@/lib/utils'
-import { montserrat } from '@/fonts'
+
+const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
 
 export const metadata: Metadata = {
-  title: 'Ignacio Ballestrino Portfolio',
+  title: 'Ignacio Ballestrino, programador en Montevideo',
   description:
-    'Portfolio of Ignacio Ballestrino, a fullstack developer from Uruguay'
+    'Soy Nacho Ballestrino, programador de Montevideo. Hago webs, tiendas online y sistemas a medida para pymes de Uruguay desde InnovaWave.'
 }
 
-export default function RootLayout({
-  children
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang='en'>
-      <body className={cn(montserrat.className, ``)}>{children}</body>
+    <html lang="es-UY" className={geist.variable} data-scroll-behavior="smooth">
+      <body>{children}</body>
     </html>
   )
 }
